@@ -246,6 +246,7 @@ p{margin:0}
 
 /* Per-game accents (generated) */
 /* @games:start */
+.g-hexgrove{--accent:#E2704A;--pos:50% 45%}
 .g-forge-rush{--accent:#E79A4F;--pos:50% 40%}
 .g-pipeworks{--accent:#C9824A;--pos:50% 45%}
 .g-moon-tow{--accent:#7FB3E6;--pos:50% 40%}
