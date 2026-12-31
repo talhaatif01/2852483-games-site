@@ -230,7 +230,7 @@ p{margin:0}
 .qa dt{font-weight:600;color:var(--cream);margin-top:14px}
 .qa dd{margin:4px 0 0;color:var(--ink-2)}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
-.toc a{display:inline-flex;align-items:center;min-height:40px;padding:4px 14px;border-radius:999px;border:1px solid var(--line-soft);text-decoration:none;font-size:.9rem;color:var(--ink)}
+.toc a{display:inline-flex;align-items:center;min-height:48px;padding:4px 14px;border-radius:999px;border:1px solid var(--line-soft);text-decoration:none;font-size:.9rem;color:var(--ink)}
 .toc a:hover{border-color:var(--gold)}
 .boxed{padding:18px 20px;border-radius:14px;border:1px solid var(--line-soft);background:rgba(15,34,51,.6);margin-top:18px}
 
@@ -257,6 +257,16 @@ p{margin:0}
 .g-number-forge{--accent:#E8B48A;--pos:50% 40%}
 .g-first-out{--accent:#7FD0C0;--pos:50% 50%}
 .g-pocket-circuit{--accent:#9ED46B;--pos:50% 40%}
+.g-reefburst{--accent:#5FC7E8;--pos:50% 45%}
+.g-sudoku-almanac{--accent:#7FA86B;--pos:50% 45%}
+.g-mahjong-journeys{--accent:#C9A55A;--pos:50% 40%}
+.g-marble-chain{--accent:#E2B04A;--pos:50% 45%}
+.g-triple-tiles{--accent:#8FCB5B;--pos:50% 45%}
+.g-gemblaze{--accent:#E0703A;--pos:50% 45%}
+.g-bolt-and-box{--accent:#6FA3D8;--pos:50% 45%}
+.g-jigsaw-journeys{--accent:#D98B5F;--pos:50% 40%}
+.g-pair-link{--accent:#7FB8D8;--pos:50% 40%}
+.g-knit-out{--accent:#E58FA6;--pos:50% 40%}
 /* @games:end */
 .btn.solid{background:var(--gold);color:#14202b;border-color:var(--gold)}
 .btn.solid:hover{background:var(--gold-hi)}
