@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tivexa.games/</loc></url>
+    <url><loc>https://tivexa.games/</loc></url>
   <url><loc>https://tivexa.games/games/</loc></url>
   <url><loc>https://tivexa.games/support/</loc></url>
   <url><loc>https://tivexa.games/sortwise/</loc></url>
@@ -22,7 +22,12 @@
   <url><loc>https://tivexa.games/hexgrove/privacy/</loc></url>
   <url><loc>https://tivexa.games/bolt-and-box/privacy/</loc></url>
   <url><loc>https://tivexa.games/knit-out/privacy/</loc></url>
-  <url><loc>https://tivexa.games/pulse-paddle/privacy/</loc></url>
   <url><loc>https://tivexa.games/triple-tiles/privacy/</loc></url>
   <url><loc>https://tivexa.games/gemblaze/privacy/</loc></url>
+  <url><loc>https://tivexa.games/reefburst/privacy/</loc></url>
+  <url><loc>https://tivexa.games/sudoku-almanac/privacy/</loc></url>
+  <url><loc>https://tivexa.games/mahjong-journeys/privacy/</loc></url>
+  <url><loc>https://tivexa.games/marble-chain/privacy/</loc></url>
+  <url><loc>https://tivexa.games/jigsaw-journeys/privacy/</loc></url>
+  <url><loc>https://tivexa.games/pair-link/privacy/</loc></url>
 </urlset>
